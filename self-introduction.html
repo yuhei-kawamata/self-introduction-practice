@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介 - 山田太郎 -</title>
+</head>
+<body>
+    <h1>自己紹介</h1>
+
+    <span>
+        <h2>プロフィール</h2>
+        <p>名前：山田太郎</p>
+        <p>年齢：30歳</p>
+        <p>出身地：大阪府</p>
+        <p>趣味：野球観戦</p>
+    </span>
+
+    <span>
+        <h2>好きなもの</h2>
+        <ul>
+            <li>トマト</li>
+            <li>スイカ</li>
+            <li>メロン</li>
+        </ul>
+    </span>
+
+    <span>
+        <h2>今年の目標</h2>
+        <ol>
+            <li>よく寝る</li>
+            <li>よく遊ぶ</li>
+            <li>よく笑う</li>
+        </ol>
+    </span>
+
+    <span>
+        <h2>リンク</h2>
+        <a href="https://github.com/dashboard" target="blank">私のGitHub</a>
+    </span>
+
+    <span>
+        <h2>好きな風景</h2>
+        <img src="https://natgeo.nikkeibp.co.jp/atcl/gallery/072900315/" alt="好きな風景" width="400" height="300">
+    </span>
+    
+    <span>
+        <h2>お問い合わせ</h2>
+        <form action="submit" method="POST">
+            <p>
+                <label>
+                    お名前：
+                    <input type="text" name="username" placeholder="ユーザー名を入力" required>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    お問い合わせ種別：
+                    <select name="question">
+                        <option value="">-- 選択してください --</option>
+                        <option value="ippan">一般的なお問い合わせ</option>
+                        <option value="goiken">ご意見・ご要望</option>
+                    </select>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    お問い合わせ内容：
+                    <textarea name="meggage" rows="5" cols="40" placeholder="お問い合わせ内容を入力してください" required></textarea>
+            </p>
+
+            <p>
+                <label>
+                    <button type="submit">送信</button>
+                </label>
+            </p>
+        </form>
+    </span>
+
+    
+
+    
+</body>
+</html>
